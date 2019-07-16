@@ -1,6 +1,6 @@
 Welcome to the privacy-policy wiki!
 <!DOCTYPE html>
-<!-- saved from url=(0067)http://glitterlabs.com/privacy_policy/Wahpost_privacy_policy.html -->
+<!-- saved from url=(0067)http://glitterlabs.com/privacy_policy/wahchat_privacy_policy.html -->
 <html class="gr__glitterlabs_com"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width">
 	<title>Privacy Policy</title>
 	<style type="text/css">body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; padding:1em; }
@@ -9,13 +9,13 @@ Welcome to the privacy-policy wiki!
 <body data-gr-c-s-loaded="true">
 <h2>Privacy Policy</h2>
 
-<p>Glitter Technology Ventures built the Wahpost app as a Free app. This SERVICE is provided by Glitter Technology Ventures at no cost and is intended for use as is.</p>
+<p>Glitter Technology Ventures built the wahchat app as a Free app. This SERVICE is provided by Glitter Technology Ventures at no cost and is intended for use as is.</p>
 
 <p>This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service.</p>
 
 <p>If you choose to use our Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that we collect is used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.</p>
 
-<p>The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at Wahpost unless otherwise defined in this Privacy Policy.</p>
+<p>The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is accessible at wahchat unless otherwise defined in this Privacy Policy.</p>
 
 <p><strong>Information Collection and Use</strong></p>
 
@@ -85,7 +85,7 @@ uses-permissionandroid:name="android.permission.READ_EXTERNAL_STORAGE"</p>
 
 <p><u><strong>4. Location and Google map</strong></u></p>
 
-<p>uses-permission android:name="com.Wahpost.googlemapsv2.permission.MAPS_RECEIVE"<br>
+<p>
 uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"<br>
 uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"</p>
 
